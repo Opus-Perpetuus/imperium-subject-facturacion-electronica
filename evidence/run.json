@@ -1,0 +1,11 @@
+{
+  "feature": "facturacion-electronica",
+  "action": "Launch con bun run local del commit 0074408 contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3209; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/facturacion-electronica.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-facturacion-electronica). subject-facturacion-electronica.cfdi-catalog GET /cfdi-catalog vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401); subject-facturacion-electronica.cfdi-document GET /cfdi-document vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401); subject-facturacion-electronica.cfdi-issuer-profile GET /cfdi-issuer-profile vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/facturacion-electronica/doctor.json",
+    "evidence/facturacion-electronica/cfdi-catalog.json",
+    "evidence/facturacion-electronica/cfdi-document.json",
+    "evidence/facturacion-electronica/cfdi-issuer-profile.json"
+  ]
+}
