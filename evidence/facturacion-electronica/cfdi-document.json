@@ -1,0 +1,21 @@
+{
+  "id": "subject-facturacion-electronica.cfdi-document",
+  "ruta": "GET /cfdi-document",
+  "esperado": "HTTP 200",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 6,
+  "body": {
+    "data": [],
+    "total_elementos": 0,
+    "message": "Ruta encontrada",
+    "fv_denied": [
+      "custom_data",
+      "payload",
+      "canonical",
+      "validation_issues"
+    ]
+  },
+  "sin_sesion_status": 401
+}
